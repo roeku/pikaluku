@@ -20,7 +20,7 @@ import { GoogleGenAI, Schema, Type } from '@google/genai';
 
 const app = express();
 
-const GEMINI_MODEL = 'gemini-2.5-flash-lite';
+const GEMINI_MODEL = 'gemini-3-flash-preview';
 const AI_RATE_LIMIT_PER_MIN = 8; // soft cap to avoid free-tier 20/min limit
 const AI_BLOCK_KEY = 'pikaluku:ai:block-until'; // timestamp (ms)
 const AI_MINUTE_COUNT_KEY = 'pikaluku:ai:minute-count';
